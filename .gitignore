@@ -1,0 +1,21 @@
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+.aws/
+cdk.out/
+*.pem
+*.key
+
+# Platform & tooling
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

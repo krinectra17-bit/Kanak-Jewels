@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/base.css";
+
+@theme {
+  --color-ivory: var(--color-ivory);
+  --color-ivory-raised: var(--color-ivory-raised);
+  --color-beige: var(--color-beige);
+  --color-beige-deep: var(--color-beige-deep);
+  --color-surface-soft: var(--color-surface-soft);
+  --color-footer: var(--color-footer);
+  --color-rule: var(--color-rule);
+  --color-rule-subtle: var(--color-rule-subtle);
+  --color-rule-dark: var(--color-rule-dark);
+  --color-obsidian: var(--color-obsidian);
+  --color-obsidian-soft: var(--color-obsidian-soft);
+  --color-ink-muted: var(--color-ink-muted);
+  --color-ink-subtle: var(--color-ink-subtle);
+  --color-ivory-muted: var(--color-ivory-muted);
+  --color-champagne: var(--color-champagne);
+  --color-champagne-bright: var(--color-champagne-bright);
+  --color-champagne-deep: var(--color-champagne-deep);
+  --color-rose-deep: var(--color-rose-deep);
+  --color-rose-border: var(--color-rose-border);
+  --color-champagne-wash: var(--color-champagne-wash);
+  --color-gold-hairline: var(--color-gold-hairline);
+  --color-whatsapp: var(--color-whatsapp);
+  --color-whatsapp-hover: var(--color-whatsapp-hover);
+  --color-whatsapp-ink: var(--color-whatsapp-ink);
+  --color-danger: var(--color-danger);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
